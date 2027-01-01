@@ -1,0 +1,10 @@
+date,company,role,job_id,location,country,source,type,verification,outcome,follow_up,link,notes
+2027-01-02,Northstar Example Ltd,QA Manager,DEMO-001,Pune,India,Official portal,Application,Confirmed,Pending,No,,"Fictional example: application receipt"
+2027-01-02,Cedar Example Bank,Test Manager,DEMO-002,London,United Kingdom,LinkedIn,Application,Confirmed,Interview,Yes,,"Fictional example: interview invitation"
+2027-01-03,Harbor Example Software,Quality Engineering Lead,DEMO-003,Bengaluru,India,Recruiter email,Application,Confirmed,Rejected,No,,"Fictional example: employer rejection email"
+2027-01-03,Maple Example Systems,QA Lead,DEMO-004,Berlin,Germany,Official portal,Application,Confirmed,Shortlisted,Yes,,"Fictional example: shortlist confirmation"
+2027-01-04,Blue Horizon Example,QA Delivery Manager,DEMO-005,Singapore,Singapore,Official portal,Application,Needs verification,Unknown,No,,"Fictional example: awaiting submission evidence"
+2027-01-04,Orchid Example Group,Test Manager,DEMO-006,Mumbai,India,Naukri,Application,Pending submission,Unknown,No,,"Fictional example: draft not yet submitted"
+2027-01-02,Northstar Example Ltd,Career account,,Pune,India,Official portal,Registration,Confirmed,Registered,Not applicable,,"Fictional example: registration confirmation"
+2027-01-03,Maple Example Systems,Career account,,Berlin,Germany,Official portal,Registration,Confirmed,Registered,Not applicable,,"Fictional example: account created"
+2027-01-04,Orchid Example Group,Career account,,Mumbai,India,Official portal,Registration,Needs verification,Unknown,Not applicable,,"Fictional example: email verification pending"
